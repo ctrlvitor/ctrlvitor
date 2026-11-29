@@ -11,8 +11,13 @@
 
 <br/>
 
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,js,ts,react,nextjs,nodejs,express,postgres,mysql,sqlite,mongodb,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,js,ts,react,nextjs&theme=dark" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,sqlite,mongodb&theme=dark" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" />
 </p>
 
 <br/>
