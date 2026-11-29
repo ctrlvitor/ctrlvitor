@@ -1,11 +1,11 @@
-<h1 align="center">ᴡᴇʟᴄᴏᴍᴇ</h1>
+<h1 align="center">ᴀɴᴅ ᴡᴇʟᴄᴏᴍᴇ</h1>
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/54/bd/a3/54bda352b17744efa1f6898040455423.gif" alt="banner" width="50%" />
 </p>
 
 <p align="center">
-  <em>𝙲𝚛𝚊𝚏𝚝𝚒𝚗𝚐 𝚜𝚘𝚖𝚎 𝚐𝚘𝚘𝚍 𝚎𝚡𝚙𝚎𝚛𝚒𝚎𝚗𝚌𝚎𝚜.</em><br/>
+  <em>𝙲𝚛𝚊𝚏𝚝𝚒𝚗𝚐 𝚜𝚘𝚖𝚎 𝚐𝚘𝚘𝚍 𝚝𝚑𝚒𝚗𝚐𝚜.</em><br/>
   <em>~</em> <strong>𝓕𝓾𝓵𝓵𝓼𝓽𝓪𝓬𝓴 𝓓𝓮𝓿𝓮𝓵𝓸𝓹𝓮𝓻</strong> <em>~</em>
 </p>
 
@@ -66,6 +66,6 @@
 <br/>
 
 <p align="center">
-  <strong>“Not everything needs to be explained. Some things are just built.”</strong><br/>
-  <em><sub>— ᴘʀᴏʙᴀʙʟʏ ɴᴏᴛ ꜰʀᴏᴍ ᴀ ꜰᴏʀᴛᴜɴᴇ ᴄᴏᴏᴋɪᴇ</sub></em>
+  <strong>“𝐓𝐡𝐞𝐫𝐞 𝐰𝐚𝐬 𝐩𝐫𝐨𝐛𝐚𝐛𝐥𝐲 𝐚𝐧 𝐞𝐚𝐬𝐢𝐞𝐫 𝐰𝐚𝐲 𝐭𝐨 𝐝𝐨 𝐭𝐡𝐢𝐬.”</strong><br/>
+  <em><sub>— ᴘʀᴏʙᴀʙʟʏ (not) ꜰʀᴏᴍ ᴍʏ ᴍɪɴᴅ</sub></em>
 </p>
