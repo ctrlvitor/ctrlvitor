@@ -12,58 +12,50 @@
 <br/>
 
 <p align="center">
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="js" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="ts" />
- &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass" />
-  &nbsp;
-  <img src="https://www.svgrepo.com/show/374118/tailwind.svg" height="40" alt="tailwind" />
-
-  <br>
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb" />
-
-  <br>
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git" />
+  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,js,ts,react,nextjs,nodejs,express,postgres,mysql,sqlite,mongodb,git&theme=dark" />
 </p>
 
 <br/>
 
 ---
 
+
+<br/>
+
+
 <br/>
 
 <p align="center">
-  <strong style="font-family: monospace;">- 𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎𝚜 -</strong><br/><br/>
-  <strong style="font-family: serif;">
-    𝑝𝑜𝑟𝑡𝑢𝑔𝑢𝑒𝑠𝑒 – 𝑛𝑎𝑡𝑖𝑣𝑒
-    <br/>
-    𝑒𝑛𝑔𝑙𝑖𝑠ℎ – 𝑓𝑙𝑢𝑒𝑛𝑡
-    <br/>
-    𝑠𝑝𝑎𝑛𝑖𝑠ℎ – 𝑏𝑎𝑠𝑖𝑐
-  </strong>
+  <strong>— 𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎𝚜 —</strong>
+  <br/><br/>
+
+  <img src="https://flagcdn.com/w40/br.png" width="22" alt="Brazil"/>
+  &nbsp; <strong><i>𝑃𝑜𝑟𝑡𝑢𝑔𝑢𝑒𝑠𝑒</i></strong>
+  - 𝗡𝗮𝘁𝗶𝘃𝗲
+  <br/><br/>
+
+  <img src="https://flagcdn.com/w40/us.png" width="22" alt="USA"/>
+  &nbsp; <strong><i>𝐸𝑛𝑔𝑙𝑖𝑠ℎ</i></strong>
+  - 𝗙𝗹𝘂𝗲𝗻𝘁
+  <br/><br/>
+
+  <img src="https://flagcdn.com/w40/es.png" width="22" alt="Spain"/>
+  &nbsp; <strong><i>𝑆𝑝𝑎𝑛𝑖𝑠ℎ</i></strong>
+  - 𝗕𝗮𝘀𝗶𝗰
 </p>
 
 <br/>
+
+<p align="center">
+  <strong>— 𝙵𝚒𝚗𝚍 𝙼𝚎 —</strong>
+  <br/><br/>
+
+  <a href="https://discord.com/users/day202x">
+    <img src="https://img.shields.io/badge/day202x-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"/>
+  </a>
+</p>
+
+---
 
 <p align="center">
   <strong>“𝐓𝐡𝐞𝐫𝐞 𝐰𝐚𝐬 𝐩𝐫𝐨𝐛𝐚𝐛𝐥𝐲 𝐚𝐧 𝐞𝐚𝐬𝐢𝐞𝐫 𝐰𝐚𝐲 𝐭𝐨 𝐝𝐨 𝐭𝐡𝐢𝐬.”</strong><br/>
